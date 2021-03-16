@@ -1,1 +1,1 @@
-Welcome to the discord-qbit wiki!
+Manage qbittorrent-webui by discord bot
