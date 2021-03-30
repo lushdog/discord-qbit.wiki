@@ -1,6 +1,4 @@
-# Manage qbittorrent by discord bot
-
-## installation (pm2)
+# installation (pm2)
 * ### Install nodejs
 `wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash`
 
@@ -36,7 +34,8 @@ Then edit the config.json, add your qbittorrent info and discord bot token.
 
 `pm2 restart discord-qbit`
 
-## Installtion (docker)
+
+# Installtion (docker)
 
 ### Create config file `config.json`, then put your token and qbittorrent infomation in.
 
