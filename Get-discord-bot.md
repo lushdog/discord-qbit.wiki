@@ -1,5 +1,5 @@
 ## Get discord bot
-Thank [requestrr](https://github.com/darkalfx/requestrr/wiki/Connecting-the-bot-to-Discord) for the tutorial
+Thanks to [requestrr](https://github.com/darkalfx/requestrr/wiki/Connecting-the-bot-to-Discord) for the tutorial
 
 ### **#1** Go to the [Discord Developer Portal](https://discordapp.com/developers/applications), once you've logged in, create an application:
 
