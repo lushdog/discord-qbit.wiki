@@ -1,4 +1,4 @@
-# Manage qbittorrent-webui by discord bot
+# Manage qbittorrent by discord bot
 
 ## Installtion (pm2)
 * ### Install nodejs
