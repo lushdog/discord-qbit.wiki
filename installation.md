@@ -1,6 +1,6 @@
 # Manage qbittorrent by discord bot
 
-## Installtion (pm2)
+## installation (pm2)
 * ### Install nodejs
 `wget -qO- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash`
 
