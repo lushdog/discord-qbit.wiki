@@ -38,24 +38,31 @@ Then edit the config.json, add your qbittorrent info and discord bot token.
 
 ## Installtion (docker)
 
-## Get discord bot
+### Create config file `config.json`, then put your token and qbittorrent infomation in.
 
-### **#1** Go to the [Discord Developer Portal](https://discordapp.com/developers/applications), once you've logged in, create an application:
+```
+{
+  "server1": {
+    "QBIT_HOST": "127.0.0.1",
+    "QBIT_PORT": "8080",
+    "QBIT_USERNAME": "admin",
+    "QBIT_PASSWORD": "adminadmin"
+  },
+  "server2": {
+    "QBIT_HOST": "127.0.0.1",
+    "QBIT_PORT": "8080",
+    "QBIT_USERNAME": "admin",
+    "QBIT_PASSWORD": "adminadmin"
+  },
+  "discordToken": ""
+}
 
-![newapplication](https://i.imgur.com/teL01H9.png)
+```
 
-### **#2** Now go back in the developer portal and create a bot for the application:
+### `yourconfig` is the folder which config.json in.
 
-![createbot](https://i.imgur.com/OesI0Kv.png)
+`docker run --name discord-ptp -d -v /yourconfig:/config trancelife/discord-qbit`
 
-Enable the following two presence intent settings
+### Logs
 
-![presenceintents](https://i.imgur.com/Pcuz5T9.png)
-
-### **#3** Now copy the bot token
-
-![copybottoken](https://i.imgur.com/feHdb5f.png)
-
-### **#4** Then paste it in `config.json` here:
-
-`"clientToken": "your bot token"`
+ docker logs discord-qbit -f
