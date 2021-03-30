@@ -60,7 +60,7 @@ Then edit the config.json, add your qbittorrent info and discord bot token.
 
 ### `yourconfig` is the folder which config.json in.
 
-`docker run --name discord-ptp -d -v /yourconfig:/config trancelife/discord-qbit`
+`docker run --name discord-qbit -d -v /yourconfig:/config trancelife/discord-qbit`
 
 ### Logs
 
