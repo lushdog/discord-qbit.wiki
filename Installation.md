@@ -22,9 +22,9 @@
 
 ```
 
-### `yourconfig` is the folder which config.json in.
+### `yourconfigfolder` is the folder which config.json in.
 
-`docker run --name discord-qbit -d -v /yourconfig:/config trancelife/discord-qbit`
+`docker run --name discord-qbit -d -v /yourconfigfolder:/config trancelife/discord-qbit`
 
 ### Logs
 
